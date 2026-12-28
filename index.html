@@ -1,0 +1,201 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BOTIRJON CEFR | Multilevel Speaking mashqi</title><meta name="description" content="BOTIRJON CEFR: ingliz tili Multilevel speaking mashqi. Random savollar, taymer, ovoz yozish va AI tekshiruvi.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#e9ecfb;--card:#fff;--ink:#171a45;--accent:#3b3fd8;--on:#fff;--line:#cdd2f3;--rec:#e0364f}
+@media(prefers-color-scheme:dark){:root{--bg:#10122b;--card:#1b1e40;--ink:#eceeff;--accent:#9da2ff;--on:#10122b;--line:#34386b;--rec:#ff7286}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:28px 16px}
+h1,h2,.time{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:40px;font-weight:800;background:linear-gradient(90deg,var(--accent),var(--rec));-webkit-background-clip:text;background-clip:text;color:transparent}h2{margin-top:0;color:var(--accent)}
+section{background:var(--card);border-radius:20px;padding:22px;margin-bottom:16px}
+input,textarea,select,button{font:inherit;width:100%;box-sizing:border-box;margin:6px 0;padding:13px 16px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+button{background:var(--accent);border-color:var(--accent);color:var(--on);cursor:pointer;font-weight:600}
+button:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid var(--rec);outline-offset:2px}
+.time{font-size:96px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:12px}
+#fill{height:100%;background:var(--accent)}
+.rec .time{color:var(--rec)}.rec #fill{background:var(--rec)}
+.roll{font:800 28px/1.3 'Bricolage Grotesque',system-ui,sans-serif;text-align:center;min-height:180px}
+img{max-width:100%;border-radius:12px}pre{white-space:pre-wrap;font:inherit}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+@keyframes hue{to{background-position:200% 0}}
+@keyframes pulse{50%{transform:scale(1.05)}}
+h1,section,#app>button{animation:up .5s ease both}
+section:nth-of-type(2){animation-delay:.08s}section:nth-of-type(3){animation-delay:.16s}section:nth-of-type(n+4){animation-delay:.24s}
+h1{background-image:linear-gradient(90deg,var(--accent),var(--rec),var(--accent))!important;background-size:200% 100%;animation:up .5s ease both,hue 6s linear infinite}
+section{box-shadow:0 10px 30px #1a1d5a22}
+button{transition:transform .15s,box-shadow .2s,filter .2s}
+button:hover{box-shadow:0 8px 20px #3b3fd844}button:active{transform:scale(.97)}
+input,textarea,select{transition:border-color .2s}input:focus,textarea:focus{border-color:var(--accent)}
+#fill{transition:width .25s linear}
+.rec .time{animation:pulse 1.2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.art{display:block;width:100%;max-width:300px;margin:0 auto 8px}
+.art rect,.art path{stroke-dasharray:400;animation:draw 1.8s ease both}
+.bob{animation:bob 3s ease-in-out infinite}
+.wave path{animation:draw 1.8s ease both,wave 1.4s ease-in-out infinite}
+.wave path:nth-child(even){animation-delay:0s,.35s}
+@keyframes draw{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@keyframes wave{50%{opacity:.15}}
+.mic{display:none;max-width:200px}.rec .mic{display:block}
+table{width:100%;border-collapse:collapse}th,td{border:2px solid var(--line);padding:8px;vertical-align:top;text-align:left}th{background:var(--accent);color:var(--on)}.doodle{font-size:72px;text-align:center;border-radius:16px;background:linear-gradient(135deg,var(--line),var(--card));padding:12px;animation:bob 3s ease-in-out infinite}
+.scene{display:block;width:100%;margin:8px 0;animation:up .6s ease both}
+body{background-image:radial-gradient(circle at 10% 10%,#3b3fd833,transparent 40%),radial-gradient(circle at 90% 60%,#e0364f2b,transparent 40%),radial-gradient(circle at 30% 95%,#0b8f762b,transparent 40%);background-attachment:fixed}
+.hero{display:block;width:100%;margin-bottom:16px;border-radius:24px;box-shadow:0 12px 32px #1a1d5a33;animation:up .7s ease both}
+.f1{animation:bob 3s ease-in-out infinite}.f2{animation:bob 3s ease-in-out 1.2s infinite}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.cards div{background:var(--card);border-radius:18px;padding:16px;text-align:center;font-weight:600;box-shadow:0 8px 20px #1a1d5a22;animation:up .6s ease both}
+.cards b{display:block;font-size:40px;animation:bob 3s ease-in-out infinite}.cards small{display:block;font-weight:400}
+/* formal theme */
+:root{--bg:#f3f5f8;--card:#fff;--ink:#16213a;--accent:#1f3a68;--on:#fff;--line:#d5dbe6;--rec:#b3263a}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1420;--card:#172032;--ink:#e8ecf4;--accent:#8fb0e8;--on:#0e1420;--line:#2c3952;--rec:#ff7d8c}}
+body{background-image:none}
+h1{background:none!important;color:var(--accent)!important;-webkit-text-fill-color:currentColor;font-size:34px;border-bottom:3px solid var(--accent);padding-bottom:10px;animation:up .4s ease both}
+section{border-radius:12px;border:1px solid var(--line);box-shadow:0 4px 14px #0b163014}
+input,textarea,select,button{border-radius:8px}
+.art{display:none}.rec .mic{display:block}.bob,.rec .time{animation:none}
+.cards div{border-radius:10px;border-left:4px solid var(--accent);text-align:left;box-shadow:none;animation:up .4s ease both}
+.cards b{font-size:18px;animation:none;color:var(--accent)}
+.photo{width:100%;aspect-ratio:4/3;background-size:215% auto;border-radius:10px;margin:8px 0}
+.eq{display:flex;align-items:center;justify-content:center;gap:5px;height:64px;margin:12px 0}
+.eq i{width:5px;height:100%;border-radius:5px;background:var(--accent);transform:scaleY(.2);animation:eq 1.3s ease-in-out infinite}
+.rec .eq i{background:var(--rec);animation-duration:.8s}
+@keyframes eq{50%{transform:scaleY(.95)}}
+.rec .mic{display:none}
+.cam{position:fixed;right:10px;top:10px;width:84px;border-radius:10px;border:2px solid var(--rec);transform:scaleX(-1);z-index:5}figure{display:inline-block;width:47%;margin:4px 1%;vertical-align:top;font-size:13px}figure img{width:100%}
+</style></head><body><main id="app"></main>
+<script>
+const app=document.getElementById('app'),KEY='mls1',PARTS=['1.1','1.2','2','3'];
+const empty=()=>({'1.1':[],'1.2':[],'2':[],'3':[]});
+let db={admin:null,users:{},q:empty(),time:{'1.1':[5,30],'1.2':[10,45],'2':[60,120],'3':[60,120]},key:'',model:'gemini-3.8-flash',results:[]},me=null;
+try{db=JSON.parse(localStorage.getItem(KEY))||db}catch(e){}
+db.q=empty();
+const toQ=rows=>{db.q=empty();rows.forEach(r=>db.q[r.part].push({id:r.id,t:r.t,img:r.img||undefined}))};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({...db,q:empty()}));return true}catch(e){alert("Saqlanmadi: xotira to‘lgan yoki yopiq.");return false}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $=id=>document.getElementById(id);
+const hash=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+
+if(db.model==='gemini-flash-latest')db.model='gemini-3.8-flash';
+if(db.fast!==1){db.model='gemini-3.1-flash-lite';db.fast=1;try{localStorage.setItem(KEY,JSON.stringify({...db,q:empty()}))}catch(e){}}
+const SB='https://hoevqdvbzjpfuiimdstx.supabase.co',PK='sb_publishable_fAkdfqxozpdSrgyqgZQOlQ_sa6yxO1j';let cred=null;
+async function rpc(name,args){const r=await fetch(SB+'/rest/v1/rpc/'+name,{method:'POST',headers:{apikey:PK,'Content-Type':'application/json'},body:JSON.stringify(args)});const t=await r.text();const j=t?JSON.parse(t):null;if(!r.ok)throw Error(j?.message||r.status);return j}
+async function keep(text){try{await rpc('save_result',{p_login:cred.l,p_pass:cred.p,p_body:text})}catch(e){alert('Natija serverga saqlanmadi: '+e.message)}}
+const cards=()=>`<div class="cards">${[['1.1','Qisqa savollar'],['1.2','Rasmlarni solishtirish'],['2','Uzun javob'],['3','Munozara']].map(([n,t])=>`<div><b>Part ${n}</b>${t}</div>`).join('')}</div>`;
+const wave=()=>`<div class="eq" aria-hidden="true">${Array.from({length:28},(_,i)=>`<i style="animation-delay:-${(i*7%13)/10}s"></i>`).join('')}</div>`;
+function login(){me=null;cred=null;jobs={};
+app.innerHTML=`<h1>BOTIRJON CEFR</h1>${wave()}<p>Multilevel speaking mashqi</p><p><small>Versiya 25</small></p><section><p>Login va parolni kiriting.</p><input id="l" placeholder="Login" autocapitalize="none"><input id="p" type="password" placeholder="Parol"><button id="go">Kirish</button></section>`;
+$('go').onclick=async()=>{const l=$('l').value.trim().toLowerCase(),p=$('p').value;let role;try{role=await rpc('app_login',{p_login:l,p_pass:p})}catch(e){return alert('Serverga ulanib bo‘lmadi: '+e.message)}
+if(!role)return alert('Login yoki parol noto‘g‘ri.');cred={l,p};if(role==='admin')return admin();me=l;home()}}
+function admin(){
+app.innerHTML=`<h1>Admin panel</h1><button id="out">Chiqish</button>
+<section><h2>O‘quvchi qo‘shish</h2><input id="ul" placeholder="O‘quvchi logini" autocomplete="off" autocapitalize="none"><input id="up" placeholder="O‘quvchi paroli" autocomplete="off" autocapitalize="none"><button id="ua">Saqlash</button></section>
+<section><h2>Savol qo‘shish</h2><select id="part">${PARTS.map(p=>`<option>${p}</option>`).join('')}</select><textarea id="qt" rows="5" placeholder="Savol matni. 1.2 da har bir savol alohida qatorda. Ko‘p savol qo‘shsangiz, orasida bo‘sh qator qoldiring."></textarea><label>Rasm (1.2 uchun 2 ta rasmni birga tanlang)<input id="img" type="file" accept="image/*" multiple></label><button id="qa">Qo‘shish</button><label>Tayyor savollarni yuklash (savollar.json)<input id="imp" type="file" accept=".json,application/json"></label><div id="list"></div></section>
+<section><h2>Vaqt (tayyorlanish / gapirish, soniya)</h2>${PARTS.map(p=>`Part ${p}<input type="number" min="0" data-t="${p}" data-i="0" value="${db.time[p][0]}"><input type="number" min="5" data-t="${p}" data-i="1" value="${db.time[p][1]}">`).join('')}</section>
+<section><h2>Imtihon kuni</h2><input id="dl" placeholder="O‘quvchi logini (bo‘sh qolsa: hammaga)" autocapitalize="none"><input id="dd" type="date"><button id="ds">Ruxsat berish</button><p><small>Sana bo‘sh bo‘lsa, ruxsat bekor qilinadi.</small></p></section>
+<section><h2>Imtihon suratlari</h2><div id="ph">Yuklanmoqda...</div></section>
+<section><h2>Videolar</h2><label><input type="checkbox" id="vo" style="width:auto"> Imtihonda video yozilsin</label><div id="vl">Yuklanmoqda...</div></section>
+<section><h2>Natijalar</h2><div id="rs">Yuklanmoqda...</div></section>`;
+const list=()=>{const p=$('part').value;$('list').innerHTML=db.q[p].map((q,i)=>`<pre>${esc(q.t)}${q.img?' (rasm bor)':''}</pre><button data-d="${i}">O‘chirish</button>`).join('')};
+const me_=()=>({a_login:cred.l,a_pass:cred.p});
+const load=async()=>{try{toQ(await rpc('get_questions',{p_login:cred.l,p_pass:cred.p}));list()}catch(e){$('list').textContent='Savollar yuklanmadi: '+e.message}};
+load();$('part').onchange=list;
+$('imp').onchange=async()=>{const file=$('imp').files[0];if(!file)return;try{const x=JSON.parse(await file.text());let n=0;for(const p in x)for(const q of x[p]){if(db.q[p].some(o=>o.t===q.t))continue;await rpc('add_question',{...me_(),p_part:p,p_t:q.t,p_img:q.img||null});n++}alert('Yuklandi: '+n+' ta savol.')}catch(e){alert('Yuklanmadi: '+e.message)}load()};$('out').onclick=login;
+$('list').onclick=e=>{const i=e.target.dataset.d;if(i!==undefined&&confirm('O‘chirilsinmi?')){rpc('del_question',{...me_(),p_id:db.q[$('part').value][i].id}).then(load).catch(x=>alert(x.message))}};
+$('qa').onclick=async()=>{const p=$('part').value,t=$('qt').value.trim(),fs=[...$('img').files];if(!t)return;let img;
+if(fs.length){const bs=await Promise.all(fs.map(f=>createImageBitmap(f))),w=Math.min(700,Math.max(...bs.map(x=>x.width))),hs=bs.map(x=>Math.round(x.height*w/x.width)),c=document.createElement('canvas');c.width=w;c.height=hs.reduce((n,h)=>n+h+8,-8);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);let y=0;bs.forEach((x,i)=>{g.drawImage(x,0,y,w,hs[i]);y+=hs[i]+8});img=c.toDataURL('image/jpeg',.7)}
+const items=img?[{t,img}]:t.split(/\n\s*\n/).map(x=>({t:x.trim()}));try{for(const q of items)await rpc('add_question',{...me_(),p_part:p,p_t:q.t,p_img:q.img||null});$('qt').value='';$('img').value=''}catch(e){alert('Qo‘shilmadi: '+e.message)}load()};
+app.querySelectorAll('[data-t]').forEach(x=>x.onchange=()=>{db.time[x.dataset.t][x.dataset.i]=+x.value;save()});
+
+$('ds').onclick=async()=>{try{const n=await rpc('set_exam_date',{a_login:cred.l,a_pass:cred.p,p_login:$('dl').value.trim().toLowerCase(),p_date:$('dd').value||null});alert(n?'Saqlandi: '+n+' ta o‘quvchi.':'Bunday o‘quvchi topilmadi.')}catch(e){alert('Saqlanmadi: '+e.message)}};
+$('ua').onclick=async()=>{const l=$('ul').value.trim().toLowerCase(),p=$('up').value;if(!l||p.length<4)return alert('Login va kamida 4 belgili parol kiriting.');try{await rpc('add_user',{a_login:cred.l,a_pass:cred.p,p_login:l,p_pass:p});alert('Saqlandi: '+l);$('ul').value=$('up').value=''}catch(e){alert('Saqlanmadi: '+e.message)}};
+$('ph').onclick=async e=>{const b=e.target,id=b.dataset&&b.dataset.ph;if(!id||!confirm('Surat butunlay o‘chirilsinmi?'))return;try{await rpc('del_photo',{a_login:cred.l,a_pass:cred.p,p_id:+id});b.parentElement.remove()}catch(x){alert('O‘chirilmadi: '+x.message)}};
+rpc('list_photos',{a_login:cred.l,a_pass:cred.p}).then(x=>{$('ph').innerHTML=x.map(r=>`<figure><img src="${esc(r.img)}" alt="Imtihon surati"><figcaption>${esc(r.login)}, Part ${esc(r.part)}, ${esc(new Date(r.created_at).toLocaleString())}</figcaption><button data-ph="${r.id}">Ko‘rdim, o‘chirish</button></figure>`).join('')||'Hali surat yo‘q.'}).catch(e=>{$('ph').textContent=e.message});
+const au={a_login:cred.l,a_pass:cred.p};
+rpc('video_on',{}).then(v=>$('vo').checked=!!v).catch(()=>{});
+$('vo').onchange=()=>rpc('set_video',{...au,p_on:$('vo').checked}).catch(e=>alert('Saqlanmadi: '+e.message));
+rpc('list_videos',au).then(x=>{$('vl').innerHTML=x.map(r=>`<p>${esc(r.login)}, Part ${esc(r.part)}, ${esc(new Date(r.created_at).toLocaleString())}<button data-see="${r.id}">Ko‘rish</button><button data-del="${r.id}">Ko‘rdim, o‘chirish</button></p>`).join('')||'Hali video yo‘q.'}).catch(e=>{$('vl').textContent=e.message});
+$('vl').onclick=async e=>{const b=e.target,d=b.dataset||{};try{if(d.see){const src=await rpc('get_video',{...au,p_id:+d.see}),v=document.createElement('video');v.controls=true;v.playsInline=true;v.style.width='100%';v.src=URL.createObjectURL(await(await fetch(src)).blob());b.replaceWith(v)}else if(d.del&&confirm('Video butunlay o‘chirilsinmi?')){await rpc('del_video',{...au,p_id:+d.del});b.parentElement.remove()}}catch(x){alert(x.message)}};
+rpc('list_results',{a_login:cred.l,a_pass:cred.p}).then(x=>{$('rs').innerHTML=x.map(r=>`<details><summary>${esc(r.login)}, ${esc(new Date(r.created_at).toLocaleString())}</summary><pre>${esc(r.body)}</pre></details>`).join('')||'Hali natija yo‘q.'}).catch(e=>{$('rs').textContent=e.message})}
+function home(){rpc('video_on',{}).then(v=>VID=!!v).catch(()=>{});app.innerHTML=`<svg class="art" viewBox="0 0 240 150" role="img" aria-label="Mikrofon chizmasi" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"><g class="bob"><rect x="100" y="20" width="40" height="72" rx="20" fill="var(--card)"/><path d="M108 40h24M108 54h24M108 68h24"/><path d="M86 68c0 46 68 46 68 0M120 103v26M98 131h44"/></g><g class="wave" stroke="var(--rec)"><path d="M68 45q-12 20 0 40"/><path d="M48 33q-22 32 0 64"/><path d="M172 45q12 20 0 40"/><path d="M192 33q22 32 0 64"/></g></svg><h1>Salom, ${esc(me)}</h1>${wave()}${cards()}<section><label><input type="checkbox" id="pr" style="width:auto"> Mashq rejimi: har qismga 5 daqiqagacha tayyorlanish</label><button id="s">Imtihonni boshlash</button><button id="out">Chiqish</button></section>`;
+$('out').onclick=login;$('s').onclick=()=>exam($('pr').checked)}
+
+const shuffle=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+function count(sec,label){return new Promise(done=>{$('lab').textContent=label;app.classList.toggle('rec',label.startsWith('Gapiring'));let end=Date.now()+sec*1000,t;const fin=()=>{clearInterval(t);done()};const r0=RUN,tick=()=>{if(r0!==RUN){clearInterval(t);return}const s=Math.max(0,Math.ceil((end-Date.now())/1000));$('fill').style.width=(s/sec*100)+'%';$('tm').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(!s)fin()};t=setInterval(tick,200);tick();$('skip').onclick=fin})}
+
+let inExam=false,left=0,wake=null;
+const keepAwake=async()=>{try{wake=await navigator.wakeLock.request('screen')}catch(e){}};
+let RUN=0,live=null,cam=null,VID=false,pending=0;
+async function sendVideo(part,blob){pending++;try{await rpc('save_video',{p_login:cred.l,p_pass:cred.p,p_part:part,p_data:'data:'+blob.type.split(';')[0]+';base64,'+await b64(blob)})}catch(e){alert('Video serverga saqlanmadi: '+e.message)}pending--}
+const camOff=()=>{cam&&cam.remove();cam=null};
+async function camOn(stream){camOff();cam=document.createElement('video');cam.muted=true;cam.playsInline=true;cam.className='cam';cam.srcObject=new MediaStream(stream.getVideoTracks());document.body.appendChild(cam);try{await cam.play()}catch(e){}}
+function snap(part){if(!cam||!cam.videoWidth)return;const c=document.createElement('canvas');c.width=240;c.height=Math.round(cam.videoHeight*240/cam.videoWidth);c.getContext('2d').drawImage(cam,0,0,c.width,c.height);rpc('save_photo',{p_login:cred.l,p_pass:cred.p,p_part:part,p_img:c.toDataURL('image/jpeg',.6)}).catch(()=>{})}
+function cancelExam(why){if(!inExam)return;inExam=false;RUN++;try{live&&live.getTracks().forEach(t=>t.stop());camOff();window.speechSynthesis&&speechSynthesis.cancel();wake&&wake.release();document.fullscreenElement&&document.exitFullscreen()}catch(e){}
+app.classList.remove('rec');app.innerHTML=`<section><h2>Imtihon bekor qilindi</h2><p>Siz imtihon paytida ilovadan chiqdingiz. Bu holat o‘qituvchiga yuborildi.</p><button id="back">Bosh sahifa</button></section>`;$('back').onclick=()=>home();
+keep('⚠ IMTIHON BEKOR QILINDI: '+why+'. Ball: 0/75')}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelExam('ilovadan chiqdi')});
+addEventListener('blur',()=>setTimeout(()=>{if(!document.hasFocus())cancelExam('boshqa oyna yoki ilova ochdi')},1000));
+addEventListener('beforeunload',e=>{if(inExam||pending){e.preventDefault();e.returnValue=''}});
+const speak=t=>new Promise(r=>{if(!window.speechSynthesis)return r();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;const done=()=>{clearTimeout(x);r()},x=setTimeout(done,20000);u.onend=u.onerror=done;speechSynthesis.cancel();speechSynthesis.speak(u)});
+async function roll(p){app.classList.remove('rec');app.innerHTML=`<section><h2>Part ${p}: savol tanlanmoqda</h2><p class="roll" id="rl"></p></section>`;
+const all=db.q[p];for(let i=0;i<14&&all.length;i++){$('rl').textContent=all[Math.floor(Math.random()*all.length)].t.split('\n')[0];await new Promise(r=>setTimeout(r,60+i*12))}}
+async function exam(practice){if(!confirm('Imtihon tugaguncha ilovadan chiqmaysiz. Boshqa ilovaga o‘tsangiz yoki oynani tark etsangiz, imtihon BEKOR qilinadi. Bildirishnomalarni o‘chirib qo‘ying. '+(VID?'Video ham yoziladi va 7 kunda o‘chiriladi. ':'')+'Imtihon davomida suratingiz olinadi, o‘qituvchi ko‘radi va 30 kun ichida o‘chiriladi. Mikrofon, kamera va to‘liq ekranga rozimisiz?'))return;
+try{await document.documentElement.requestFullscreen()}catch(e){}let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:true,video:{facingMode:'user',width:320}})}catch(e){return alert('Mikrofon va kameraga ruxsat bering, saytni Chrome’da oching.')}
+try{toQ(await rpc('start_exam',{p_login:cred.l,p_pass:cred.p}))}catch(e){stream.getTracks().forEach(t=>t.stop());return alert(e.message.includes('yopiq')?'Imtihon sizga ochilmagan yoki bugungi urinish ishlatilgan.':'Boshlab bo‘lmadi: '+e.message)}
+const steps=[];for(const p of PARTS){db.seen=db.seen||{};const k=me+'|'+p,n=p==='1.1'?3:1;let seen=db.seen[k]||[];
+let qs=shuffle(db.q[p].filter(q=>!seen.includes(q.t)));
+if(qs.length<n){seen=[];qs=qs.concat(shuffle(db.q[p].filter(q=>!qs.includes(q))))}
+db.seen[k]=seen.concat(qs.slice(0,n).map(q=>q.t));save();if(p==='1.1')qs.slice(0,3).forEach(q=>steps.push({p,t:q.t,img:q.img,first:true}));else if(qs[0]){const q=qs[0];if(p==='1.2')q.t.split('\n').filter(Boolean).forEach((t,i)=>steps.push({p,t,img:q.img,first:!i}));else steps.push({p,t:q.t,img:q.img,first:true})}}
+let ac=null,an=null;try{ac=new AudioContext();await ac.resume();an=ac.createAnalyser();an.fftSize=2048;ac.createMediaStreamSource(stream).connect(an)}catch(e){}
+const buf=new Float32Array(2048);const answers=[];jobs={};inExam=true;left=0;live=stream;const run=++RUN;keepAwake();await camOn(stream);
+let shown='';
+for(const s of steps){if(s.p!==shown){shown=s.p;await roll(s.p);if(run!==RUN)return;snap(s.p)}app.innerHTML=`<section><h2>Part ${s.p}</h2>${s.p==='3'?table(s.t):`<pre>${esc(s.t)}</pre>`}${s.p==='2'&&!s.img?doodle(s.t):''}${s.img?`<img src="${s.img}" alt="Savol rasmi">`:''}<p id="lab"></p>${wave()}<svg class="art mic" viewBox="0 0 240 150" role="img" aria-label="Mikrofon chizmasi" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"><g class="bob"><rect x="100" y="20" width="40" height="72" rx="20" fill="var(--card)"/><path d="M108 40h24M108 54h24M108 68h24"/><path d="M86 68c0 46 68 46 68 0M120 103v26M98 131h44"/></g><g class="wave" stroke="var(--rec)"><path d="M68 45q-12 20 0 40"/><path d="M48 33q-22 32 0 64"/><path d="M172 45q12 20 0 40"/><path d="M192 33q22 32 0 64"/></g></svg><div class="time" id="tm"></div><div class="bar"><div id="fill"></div></div><button id="skip">Keyingisi</button></section>`;
+$('lab').textContent='Savolni tinglang';$('tm').textContent='';await speak(s.t);if(run!==RUN)return;
+const [prep,talk]=db.time[s.p];const pt=practice&&s.first?300:s.first?prep:5;if(pt)await count(pt,'Tayyorlaning');if(run!==RUN)return;
+const rec=new MediaRecorder(new MediaStream(stream.getAudioTracks()),{audioBitsPerSecond:24000}),chunks=[];rec.ondataavailable=e=>chunks.push(e.data);rec.start();let vr=null;const vc=[];if(VID){try{vr=new MediaRecorder(stream,{videoBitsPerSecond:150000,audioBitsPerSecond:24000});vr.ondataavailable=e=>vc.push(e.data);vr.start()}catch(e){vr=null}}let voiced=0;const meter=setInterval(()=>{if(!an)return;an.getFloatTimeDomainData(buf);if(Math.sqrt(buf.reduce((n,v)=>n+v*v,0)/buf.length)>.015)voiced+=.1},100);
+await count(s.p==='1.2'&&!s.first?30:talk,'Gapiring, ovoz yozilmoqda');if(run!==RUN){clearInterval(meter);return}
+await new Promise(r=>{rec.onstop=r;rec.stop()});if(vr){await new Promise(r=>{vr.onstop=r;vr.stop()});sendVideo(s.p,new Blob(vc,{type:vr.mimeType}))}clearInterval(meter);answers.push({...s,voiced:ac&&ac.state==='running'?voiced:null,blob:new Blob(chunks,{type:rec.mimeType})});
+const next=steps[answers.length];if((!next||next.p!==s.p)&&answers.some(x=>x.p===s.p&&isHeard(x)))job(answers.slice(),s.p).catch(()=>{})}
+stream.getTracks().forEach(t=>t.stop());ac&&ac.close();camOff();inExam=false;try{wake&&wake.release();document.fullscreenElement&&document.exitFullscreen()}catch(e){}finish(answers)}
+
+const MAX={'1.1':5,'1.2':5,'2':5,'3':6},SCALE=[0,10,11,13,15,17,19,21,23,24,26,27,29,30,32,33,35,37,38,39,40,42,43,45,46,47,49,50,51,52,54,56,57,59,61,63,64,65,67,69,71,73,75];
+const ask=async parts=>{let r,j;for(const [i,m] of [db.model,db.model,'gemini-3.8-flash'].entries()){if(i)await new Promise(z=>setTimeout(z,i*2000));
+r=await fetch(SB+'/functions/v1/ai',{method:'POST',headers:{apikey:PK,'Content-Type':'application/json'},body:JSON.stringify({login:cred.l,pass:cred.p,model:m,body:{contents:[{parts}],generationConfig:m.startsWith('gemini-3')?{thinkingConfig:{thinkingLevel:m.includes('lite')?'minimal':'low'}}:{}}})});
+j=await r.json();if(r.ok||![429,500,503].includes(r.status))break}
+if(!r.ok)throw Error(j.error?.message||r.status);
+const t=(j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');if(!t)throw Error('AI bo‘sh javob qaytardi.');return t};
+const rules='You are a strict, fair examiner of the Uzbekistan Multilevel English speaking test. Listen to the audio carefully. Transcribe exactly what was said, keeping the mistakes. Never invent words. If there is silence or no English speech, say so and give no credit. Report only real mistakes. Score with four criteria of equal weight (25% each): 1) Fluency and Coherence: natural non-stop speech, few fillers, logical order, linking, long sentences. 2) Lexical Resource: range, synonyms, collocations, less common words, little repetition. 3) Grammatical Range and Accuracy: simple and complex structures, tenses, conditionals, relative clauses, passive, few errors. 4) Pronunciation: sounds, stress, intonation, connected speech, intelligibility. Off-topic answers score very low. Write explanations in simple Uzbek, plain text without markdown.';
+const isHeard=x=>x.voiced===null||x.voiced>=1.5;
+let jobs={};
+function job(a,p){if(!jobs[p])jobs[p]=(async()=>{const heard=a.filter(isHeard);
+const parts=[{text:rules+' For each answer write: Aytilgan gap: ... then each mistake as Xato: ... / To‘g‘ri: ... / Sabab: ... (at most 5, most serious first). Then one short line for each of the four criteria and one advice. The raw score for this whole part is from 0 to '+MAX[p]+' in steps of 0.5; unanswered or silent questions lower it. This part had '+a.filter(x=>x.p===p).length+' questions and '+heard.filter(x=>x.p===p).length+' were answered. The very last line must be exactly: BALL: N'}];
+for(const x of heard.filter(x=>x.p===p)){if(x.img&&x.first&&p==='1.2')parts.push({text:'Picture for this part:'},{inline_data:{mime_type:'image/jpeg',data:x.img.split(',')[1]}});
+parts.push({text:`Part ${p}. Question: ${x.t}`},{inline_data:{mime_type:x.blob.type.split(';')[0],data:await b64(x.blob)}})}
+return `PART ${p}\n${await ask(parts)}`})().catch(e=>{delete jobs[p];throw e});return jobs[p]}
+const PHOTO=[['challenge','indoor sports',0],['goal','indoor sports',100],['advice','board games',100],['forgave','eating at home',0],['disagreement','eating at home',100],['failed','studying in a classroom',100],['decision','supermarket',100],['achievement','studying in a classroom',0],['secret','eating at home',0]];
+const doodle=t=>{const x=PHOTO.find(d=>t.toLowerCase().includes(d[0])),q=x&&BANKQ().find(q=>q.img&&q.t.includes(x[1]));return q?`<div class="photo" role="img" aria-label="Mavzuga oid surat" style="background-image:url(${q.img});background-position:${x[2]}% 50%"></div>`:''};
+const BANKQ=()=>db.q['1.2'];
+function table(t){const l=t.split('\n'),f=l.find(x=>x.startsWith('FOR:')),g=l.find(x=>x.startsWith('AGAINST:'));if(!f||!g)return `<pre>${esc(t)}</pre>`;
+const c=x=>x.slice(x.indexOf(':')+1).split(';').map(v=>v.trim().replace(/\.$/,'')),y=c(f),n=c(g);
+return `<h3>${esc(l[0])}</h3><table><tr><th>FOR</th><th>AGAINST</th></tr>${Array.from({length:Math.max(y.length,n.length)},(_,i)=>`<tr><td>${esc(y[i]||'')}</td><td>${esc(n[i]||'')}</td></tr>`).join('')}</table>`}
+const b64=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(b)});
+function finish(a){app.classList.remove('rec');app.innerHTML=`<h1>Javoblaringiz</h1><p>Ilovadan chiqishlar soni: ${left}</p>${a.map(x=>`<section>Part ${x.p}: ${esc(x.t)}<p>${x.voiced===null?'':x.voiced<1.5?'⚠ Ovoz eshitilmadi: 0 ball':'Gapirildi: taxminan '+Math.round(x.voiced)+' soniya'}</p><audio controls src="${URL.createObjectURL(x.blob)}" style="width:100%"></audio><a download="part-${x.p}.${x.blob.type.includes('mp4')?'mp4':'webm'}" href="${URL.createObjectURL(x.blob)}">Yozuvni saqlash</a></section>`).join('')}<button id="ai">AI bilan tekshirish</button><pre id="res"></pre><button id="back">Bosh sahifa</button>`;
+$('back').onclick=()=>{if(confirm('Yozuvlar o‘chadi. Chiqilsinmi?'))home()};
+$('ai').onclick=async()=>{const btn=$('ai'),out=$('res');btn.disabled=true;out.textContent='Tekshirilmoqda...';let sec=0;const tm=setInterval(()=>btn.textContent='Tekshirilmoqda: '+(++sec)+' soniya',1000);
+try{
+const heard=a.filter(x=>x.voiced===null||x.voiced>=1.5),silent=a.length-heard.length;
+if(!heard.length){const t='UMUMIY BALL: 0/75. Hech qanday javob eshitilmadi. Mikrofonni tekshirib, qayta topshiring.';out.textContent=t;keep(t);return}
+const names=[...new Set(heard.map(x=>x.p))];let done=0;const ready=[];
+const reports=await Promise.all(names.map(async p=>{const t=await job(a,p);ready.push(t);out.textContent=`Tekshirildi: ${++done}/${names.length} qism\n\n`+ready.join('\n\n');return t}));
+out.textContent='Umumiy ball hisoblanmoqda...\n\n'+reports.join('\n\n');
+const scores=['1.1','1.2','2','3'].map(p=>{const i=names.indexOf(p);if(i<0)return[p,0];const m=[...reports[i].matchAll(/BALL:\**\s*(\d+(?:[.,]\d+)?)/gi)].pop();if(!m)throw Error('Part '+p+' bali olinmadi, qayta tekshiring.');return[p,Math.min(MAX[p],Math.round(parseFloat(m[1].replace(',','.'))*2)/2)]});
+const raw=scores.reduce((n,x)=>n+x[1],0),rating=SCALE[raw*2],level=rating>=65?'C1':rating>=51?'B2':rating>=38?'B1':'B1 dan past';
+const total=`UMUMIY BALL: ${rating}/75 (taxminiy), DARAJA: ${level}\nXom ball: ${raw}/21\n`+scores.map(([p,v])=>`Part ${p}: ${v}/${MAX[p]}`).join('\n');
+const text=total+'\n\n'+reports.join('\n\n');out.textContent=text;keep('Ilovadan chiqishlar: '+left+'\n'+text)
+}
+catch(e){out.textContent='Tekshirib bo‘lmadi: '+e.message;btn.disabled=false}finally{clearInterval(tm);btn.textContent='AI bilan tekshirish'}};
+$('ai').click()}
+login();
+</script></body></html>
